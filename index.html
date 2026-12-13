@@ -10,15 +10,47 @@
     <div class="div1">
         <img src="desktop-wallpaper-one-punch-man-manga-one-punch-man.jpg">
         <div class="div2">
-            <div class="div10"><img src="images (9).jpg"></div>
+                 <div class="div10" img id="foto-anime" onclick="darZoom()" style="cursor: zoom-in;"><img src="images (9).jpg"></div>
             <form>
                 <label for="nome" ">Seu Nome:</label><br>
                 <input type="text" id="nome" class="select name="nome" class="div3"><br><br>
                 <label for="E-mail" ">E-mail:</label><br>
                 <input type="text" id="E-mail" class="select name="E-mail  class="div3""><br><br>
+                 <label for="favorite character" ">Personagem favorito:</label><br>
+                <input type="text" id="favorite character" name="favorite character" oninput="elogiarfavoritecharacter()"><br><br>
+                 <output id="resposta" for="favorite character"></output><br><br>
             </form>
                 <button type="button" class="div3" onclick="window.location.href='oloko.html'">Click-me</button>
         </div>
-    </div>   
+    </div>
+    <script>
+        function darZoom() {
+            // 1. Pega a imagem pelo id que você inventou
+            let imagem = document.getElementById("foto-anime");
+            
+            // 2. Liga ou desliga a classe "zoom" toda vez que clicar
+            imagem.classList.toggle("zoom");
+        }
+    </script>
+     <script>
+        function elogiarfavoritecharacter() {
+            // 1. Pega o que foi digitado dentro do input
+            let textoDigitado = document.getElementById("favorite character").value.toLowerCase().trim();
+            
+            // 2. Pega a tag output onde vamos escrever a resposta
+            let caixaResposta = document.getElementById("resposta");
+              let textoLimpo = textoDigitado.replace(/[\s._-]+/g, '');
+  let pareceGoku = /g[o0uqa@][kqcg][uoaie0-9]?|k[a@4][kqcg][a@4]r[o0]t|saiyajin|ssj/.test(textoLimpo);
+              if (textoDigitado ==="") {
+    caixaResposta.value = "";}
+            else if (pareceGoku) {
+    caixaResposta.value = "BUXAAAAAAA";
+  } else if (textoDigitado.toLowerCase().includes("saitama")) {
+    caixaResposta.value = "THE STRONGEST, O MELHOR, SOLADOR DE BUXAS(GOKU)";
+  }  else {
+    caixaResposta.value = "Personagem incrivel";
+  }
+}
+    </script>   
 </body>
 </html>
