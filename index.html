@@ -21,6 +21,7 @@
                  <output id="resposta" for="favorite character"></output><br><br>
             </form>
               <p id="aviso" div class="div12"></p>
+              <p id="avisog" div class="div9"></p>
                  <button type="button" class="div3" onclick="validarEContinuar()">Click-me</button>
         </div>
     </div>
@@ -58,18 +59,21 @@
           
         function validarEContinuar() {
             let nome = document.getElementById("nome").value.trim();
-            let email = document.getElementById("E-mail").value.trim();
+            let email = document.getElementById("E-mail").value.trim();  
             let aviso = document.getElementById("aviso");
+            let avisog = document.getElementById("avisog");
+             aviso.textContent = avisog.textContent = "";
             let textoDigitado = document.getElementById("favorite character").value.toLowerCase().trim();
             let textoLimpo = textoDigitado.replace(/[\s._-]+/g, '');
             let pareceGoku = /g[o0uqa@][kqcg][uoaie0-9]?|k[a@4][kqcg][a@4]r[o0]t|saiyajin|ssj/.test(textoLimpo);
             if (nome === "" || email === "" || textoDigitado === "") {
                 aviso.textContent = "Por favor, coloque seu Gmail, nome e pernsonagem favorito para continuar!";
-            } else if (!email.includes("@gmail.com")) {
+            }
+            else if (!email.includes("@gmail.com")) {
                 aviso.textContent = "Por favor, coloque um Gmail válido (@gmail.com) para continuar!";
             }
            else if (pareceGoku) {
-                aviso.textContent = "NÃO ESSE É BUXA!";
+                avisog.textContent = "NÃO ESSE É BUXA!";
             }
           else {
                 // Se estiver tudo certo, redireciona para a próxima página
