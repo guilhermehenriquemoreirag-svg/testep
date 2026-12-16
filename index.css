@@ -2,7 +2,7 @@
 .div1{
  background-color: black;
  width: 1200px;    
- height: 1200px;
+ height: 100%;
  display: flex;
 }
 .div1 img{
