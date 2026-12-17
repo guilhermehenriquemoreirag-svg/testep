@@ -17,7 +17,7 @@
   margin-top: 100px;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 3px;
   border-top: 10px solid yellow;
 }
 .imgdiv{
