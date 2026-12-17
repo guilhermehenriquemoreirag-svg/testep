@@ -1,0 +1,98 @@
+.diva{
+    background-color: #e63946;
+    display: flex;
+    border: none;
+    color: white;
+    font-size: 16px;
+   font-weight: bold;
+   border-radius: 6px;
+   margin-left: 430px;
+}
+.divb{
+background-color: rgb(184, 183, 183);
+width: 1200px;
+height: 1000px;
+display: flex;
+flex-direction: column;
+margin-top: 10px;
+padding: 10px;
+}
+.footerb{
+    background-color: white;
+    width: 1200px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+}
+.divb h2{
+    color: white;
+}
+.divc{
+  background-color: white;
+  border: 8px solid gray;
+  width: 1172px;
+  height: 200px;
+  position: absolute;
+  margin-top: 70px;
+  display: flex;
+  padding: 10px;
+  transition: background-color 0.3s;
+}
+.divc p{
+    font-size: larger;
+}
+.divd{
+  background-color: white;
+  border: 8px solid gray;
+  width: 1172px;
+  height: 200px;
+  position: absolute;
+  margin-top: 380px;
+  display: flex;
+  padding: 10px;
+  transition: background-color 0.3s;
+}
+.divd p{
+    font-size: larger;
+}
+.divd h2{
+    margin-top: -75px;
+    position: absolute;
+    margin-left: -18px;
+}
+.dive{
+  background-color: white;
+  border: 8px solid gray;
+  width: 1172px;
+  height: 200px;
+  position: absolute;
+  margin-top: 690px;
+  display: flex;
+  padding: 10px;
+  transition: background-color 0.3s;
+}
+.dive p{
+    font-size: larger;
+}
+.dive h2{
+    margin-top: -75px;
+    position: absolute;
+    margin-left: -18px;
+}
+.div5{
+ background-color: black;
+  color: white;
+  font-size: 15px;
+  padding: 12px;
+  border-radius: 15px;
+  cursor: pointer;
+  border-color: white;
+  width: 200px;
+  height: 50px;
+ margin-top: 30px;
+  margin-left: 480px;
+
+}
+.div5:hover{
+     background-color: white;
+}

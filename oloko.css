@@ -237,8 +237,10 @@
     height: 100%;
     object-fit: cover;          
     object-position: center 20%;
-   opacity: 80%;
+    opacity: 80%;
 }
-.footer{
-  
+.footer p{
+  color: white;
+  margin-left: 300px;
+  margin-top: 50px;
 }
